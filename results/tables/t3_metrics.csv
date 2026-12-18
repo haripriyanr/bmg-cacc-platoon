@@ -1,0 +1,13 @@
+Test,Controller,e1_peak (m),e5_peak (m),Max pairwise e ratio,Max pairwise v L2 ratio,String Stable (v ratio <= 1.01)
+T3_Sinusoidal,C1_PID,1.592,1.89,1.495,0.965,YES
+T3_Sinusoidal,C2_LEADLAG,0.629,0.288,1.617,0.978,YES
+T3_Sinusoidal,C3_CACC,0.403,0.709,1.382,1.107,NO (Amplified)
+T3_Sinusoidal,C4_CKOLQR,0.288,0.269,1.352,1.014,NO (Amplified)
+T3_Sinusoidal,C5_LOSS_ADAPTIVE,3.341,1.667,1.87,1.308,NO (Amplified)
+T3_Sinusoidal,C6_CASHR,0.646,0.868,2.027,1.215,NO (Amplified)
+T3_Sinusoidal,C6_CASHR_LQR,0.18,0.159,9.27,1.09,NO (Amplified)
+T3_Sinusoidal,C7_CAIMS,0.195,0.165,2.319,1.008,YES
+T3_Sinusoidal,C5_MATCHED,3.116,1.376,2.098,1.283,NO (Amplified)
+T3_Sinusoidal,C8_BMG,0.644,0.869,2.027,1.215,NO (Amplified)
+T3_Sinusoidal,C9_IMM,0.651,0.879,2.831,1.258,NO (Amplified)
+T3_Sinusoidal,C10_AQ,1.552,3.837,1.692,1.232,NO (Amplified)

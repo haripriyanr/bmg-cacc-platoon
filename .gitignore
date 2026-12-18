@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+
+# generated, large or local-only
+results/replay/
+results/logs/
+results/paper/generated/
+src/matlab/results/parity/
+src/matlab/results/slprj/
+*.slxc
+*.asv
+~$*.docx
+
+.DS_Store
+Thumbs.db
