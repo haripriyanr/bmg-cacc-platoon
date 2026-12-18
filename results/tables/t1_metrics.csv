@@ -1,0 +1,13 @@
+Test,Controller,Max Error (m),Final Error (m),Settling Time 2% (s)
+T1_Step,C1_PID,0.897,0.567,not settled
+T1_Step,C2_LEADLAG,0.398,0.061,17.56
+T1_Step,C3_CACC,0.311,0.053,17.64
+T1_Step,C4_CKOLQR,0.617,0.033,15.76
+T1_Step,C5_LOSS_ADAPTIVE,2.289,0.686,not settled
+T1_Step,C6_CASHR,0.805,0.193,not settled
+T1_Step,C6_CASHR_LQR,0.297,0.012,15.97
+T1_Step,C7_CAIMS,0.135,0.042,4.46
+T1_Step,C5_MATCHED,2.073,0.67,not settled
+T1_Step,C8_BMG,0.828,0.206,not settled
+T1_Step,C9_IMM,0.801,0.106,not settled
+T1_Step,C10_AQ,2.198,0.049,17.23

@@ -1,0 +1,70 @@
+{
+  "VEHICLE": {
+    "mass": 1049.0,
+    "wheel_radius": 0.33,
+    "inertia": 57.118050000000004,
+    "rho_air": 1.225,
+    "Cd": 0.3,
+    "frontal_area": 2.15,
+    "Cr": 0.015,
+    "gravity": 9.81,
+    "length": 4.4,
+    "tau_act": 0.25,
+    "a_min": -6.0,
+    "a_max": 3.0,
+    "jerk_max": 10.0
+  },
+  "SPACING": {
+    "standstill_gap": 3.0,
+    "h_connected": 0.5,
+    "h_autonomous": 1.2,
+    "d_safe": 1.0,
+    "d_stop": 1.0
+  },
+  "SIM": {
+    "dt": 0.01,
+    "t_total": 30.0,
+    "n_vehicles": 6,
+    "v_lead_init": 20.0,
+    "seed": 42
+  },
+  "CASH": {
+    "epsilon": 0.001,
+    "z_epsilon": 3.09,
+    "t_horizon": 1.0,
+    "sigma_nom": 0.22,
+    "chi2_gamma": 6.63,
+    "h_rise_rate": 0.5,
+    "gap_open_rate": 2.0,
+    "h_fall_rate": -0.1,
+    "h_fall_min_accel": -0.5,
+    "delta_rise_rate": 2.0,
+    "delta_fall_rate": -0.5
+  },
+  "LQR": {
+    "q_spacing": 100.0,
+    "q_velocity": 100.0,
+    "q_accel": 100.0,
+    "r_effort": 0.5
+  },
+  "COMMS": {
+    "v2v_rate_hz": 10.0,
+    "nominal_delay": 0.05,
+    "delay_jitter": 0.02,
+    "t_ff_timeout": 0.5,
+    "p_loss_bernoulli": 0.05
+  },
+  "SENSORS": {
+    "radar_rate_hz": 20.0,
+    "radar_sigma": 0.1,
+    "radar_v_sigma": 0.05,
+    "speedo_rate_hz": 100.0,
+    "speedo_sigma": 0.02,
+    "quant_speed": 0.01,
+    "outlier_prob": 0.03,
+    "outlier_scale": 3.0,
+    "dropout_prob": 0.0,
+    "accel_sigma": 0.05,
+    "pred_accel_tau": 0.25
+  }
+}

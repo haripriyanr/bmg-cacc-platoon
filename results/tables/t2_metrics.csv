@@ -1,0 +1,13 @@
+Test,Controller,"Min Gap, all followers (m)",Max |True Error| (m),Collision
+T2_EmergencyBraking,C1_PID,0.18,5.01,NO
+T2_EmergencyBraking,C2_LEADLAG,3.12,2.01,NO
+T2_EmergencyBraking,C3_CACC,2.85,0.66,NO
+T2_EmergencyBraking,C4_CKOLQR,1.78,1.61,NO
+T2_EmergencyBraking,C5_LOSS_ADAPTIVE,2.47,5.66,NO
+T2_EmergencyBraking,C6_CASHR,2.92,2.26,NO
+T2_EmergencyBraking,C6_CASHR_LQR,2.29,3.57,NO
+T2_EmergencyBraking,C7_CAIMS,2.96,0.65,NO
+T2_EmergencyBraking,C5_MATCHED,2.71,5.46,NO
+T2_EmergencyBraking,C8_BMG,2.92,2.26,NO
+T2_EmergencyBraking,C9_IMM,2.92,2.5,NO
+T2_EmergencyBraking,C10_AQ,-3.12,9.49,YES
