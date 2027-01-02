@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+
+# paper and figure sources, kept locally
+src/python/report/
+src/python/tools/draw_diagrams.py
+results/paper/
+docs/images/paper_page1.png
+
+# generated, large or local-only
+results/replay/
+results/logs/
+src/matlab/results/parity/
+src/matlab/results/slprj/
+*.slxc
+*.asv
+~$*.docx
+
+.DS_Store
+Thumbs.db
